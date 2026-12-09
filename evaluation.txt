@@ -1,0 +1,44 @@
+EVALUATION AGAINST FIVE CRITERIA
+
+1. Must be about a missed deadline — all pass
+2. Real excuse, specific voice/detail, not generic shrug
+3. Laugh from surprise/understatement/sharp turn, not stock phrase/obvious pun
+4. Lands on first reading
+5. Every word carries weight, nothing tacked on
+
+---
+
+CUT (with reason):
+
+1. Nurse — Too long (217 chars), clinical detail drowns voice, "vent alarm...screaming" is telling not showing
+2. DJ — Good voice, but "kidney stones" is a stock gross-out gag, "killing the vibe" is filler
+3. Bus driver — "Just drive around it" is the turn, but "squirrel in fare box" strains belief, "mechanic's on vacation" is tacked-on excuse
+4. Stagehand — "Zero seconds" is tell-not-show, "quick-change zipper ate costume" is strong but "only one with seam ripper" explains too much
+5. Baker — "Threw a tantrum" personifies dough (cliché), "scraping dough off compressor coils" is vivid but "walk-in" and "four hours" dilute urgency
+6. Swimming coach — "Lifeguard froze" shifts blame, "pool noodle" undercuts stakes, reads like a sketch premise not an excuse
+7. Illustrator — Cat-on-tablet is a stock trope, "merged logo with hairball" tries too hard, "undo didn't work" is generic tech excuse
+8. Line cook — "Ticket printer jammed" + "expo screamed" + "rebuild from memory" = three excuses stacked, "well-done ribeyes" detail good but buried
+9. Teacher — "Glued fingers" is strong visual, "nurse at lunch" is real detail, "acetone and prayers" lands — SURVIVES
+10. Bike messenger — Pigeon nesting is absurd but believable, "federal offense" is the sharp turn, "before hatch" nails understatement — SURVIVES
+11. IT support — CEO/printer upside-down is a classic trope, "glossy photo paper" specific but "for a week" makes it incompetence not surprise
+12. Comic — "Opener killed so hard" is the turn, "manager made them do twenty more" is the structural absurdity, never got on stage is the cost — SURVIVES
+
+---
+
+THREE SURVIVORS:
+
+9. Elementary teacher: "Report cards late — a student glued their fingers together during craft time, the nurse was at lunch, and I spent an hour with acetone and prayers."
+   - Wins: Specific voice (teacher), real stakes (report cards deadline), concrete chaos (glued fingers, nurse at lunch), understated ending ("acetone and prayers"), every word earns its place
+   - Length: 156 chars (needs trimming)
+
+10. Bike messenger: "Package didn't make it — a pigeon nested in my basket, laid eggs, and animal control said 'federal offense' if I moved them before hatch."
+    - Wins: Absurdist but grounded (bike messenger reality), sharp legal turn ("federal offense"), perfect understatement ("before hatch"), no wasted words
+    - Length: 158 chars (needs trimming)
+
+12. Stand-up comic: "Missed the showcase — my opener killed so hard the manager made them do twenty more, and I never got on stage."
+    - Wins: Industry voice, ironic turn (killing = punishment), structural absurdity of comedy clubs, lands in one read, tight
+    - Length: 124 chars (already under limit)
+
+---
+
+FINAL PICK: The comic line is strongest — it's the only one already under 140 chars, the voice is unmistakable, the turn is structural not situational, and it lands without a single filler word. The teacher and messenger lines need cutting that would lose their best details.
