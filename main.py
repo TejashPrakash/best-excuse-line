@@ -1,7 +1,7 @@
 import os
 
 def main():
-    line = "The earnings call was 8 AM; I was in the bathroom stall rehearsing 'unprecedented headwinds' in three octaves.\n"
+    line = "Judge needed wet-ink on Exhibit C at 4:55; I was wrestling a 1972 stapler that only jams on Tuesdays.\n"
     output_dir = "/output"
     if not os.path.isdir(output_dir):
         output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", ".")

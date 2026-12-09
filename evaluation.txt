@@ -1,44 +1,67 @@
-EVALUATION AGAINST FIVE CRITERIA
+CURRENT LINE (110 chars):
+"The earnings call was 8 AM; I was in the bathroom stall rehearsing "unprecedented headwinds" in three octaves."
 
-1. Must be about a missed deadline — all pass
-2. Real excuse, specific voice/detail, not generic shrug
-3. Laugh from surprise/understatement/sharp turn, not stock phrase/obvious pun
-4. Lands on first reading
-5. Every word carries weight, nothing tacked on
-
----
-
-CUT (with reason):
-
-1. Nurse — Too long (217 chars), clinical detail drowns voice, "vent alarm...screaming" is telling not showing
-2. DJ — Good voice, but "kidney stones" is a stock gross-out gag, "killing the vibe" is filler
-3. Bus driver — "Just drive around it" is the turn, but "squirrel in fare box" strains belief, "mechanic's on vacation" is tacked-on excuse
-4. Stagehand — "Zero seconds" is tell-not-show, "quick-change zipper ate costume" is strong but "only one with seam ripper" explains too much
-5. Baker — "Threw a tantrum" personifies dough (cliché), "scraping dough off compressor coils" is vivid but "walk-in" and "four hours" dilute urgency
-6. Swimming coach — "Lifeguard froze" shifts blame, "pool noodle" undercuts stakes, reads like a sketch premise not an excuse
-7. Illustrator — Cat-on-tablet is a stock trope, "merged logo with hairball" tries too hard, "undo didn't work" is generic tech excuse
-8. Line cook — "Ticket printer jammed" + "expo screamed" + "rebuild from memory" = three excuses stacked, "well-done ribeyes" detail good but buried
-9. Teacher — "Glued fingers" is strong visual, "nurse at lunch" is real detail, "acetone and prayers" lands — SURVIVES
-10. Bike messenger — Pigeon nesting is absurd but believable, "federal offense" is the sharp turn, "before hatch" nails understatement — SURVIVES
-11. IT support — CEO/printer upside-down is a classic trope, "glossy photo paper" specific but "for a week" makes it incompetence not surprise
-12. Comic — "Opener killed so hard" is the turn, "manager made them do twenty more" is the structural absurdity, never got on stage is the cost — SURVIVES
+Criteria (heaviest first):
+1. Excuse for missed deadline
+2. Real voice with specific detail
+3. Instant laugh from surprise/understatement, not a pun
+4. Lands on one read
+5. No wasted words
 
 ---
 
-THREE SURVIVORS:
+BEST 5 CANDIDATES (tightened to <140 chars):
 
-9. Elementary teacher: "Report cards late — a student glued their fingers together during craft time, the nurse was at lunch, and I spent an hour with acetone and prayers."
-   - Wins: Specific voice (teacher), real stakes (report cards deadline), concrete chaos (glued fingers, nurse at lunch), understated ending ("acetone and prayers"), every word earns its place
-   - Length: 156 chars (needs trimming)
+1. COURT CLERK (107 chars):
+"Judge needed wet-ink on Exhibit C at 4:55; I was wrestling a 1972 stapler that only jams on Tuesdays."
+- 1: YES (missed filing deadline)
+- 2: STRONGER - "wet-ink", "Exhibit C", "4:55", "1972 stapler", "only jams on Tuesdays" — hyper-specific, proves it happened
+- 3: STRONGER - "only jams on Tuesdays" is perfect understated absurdity; laugh lands on last word
+- 4: YES
+- 5: YES - 107 chars, every word earns it
 
-10. Bike messenger: "Package didn't make it — a pigeon nested in my basket, laid eggs, and animal control said 'federal offense' if I moved them before hatch."
-    - Wins: Absurdist but grounded (bike messenger reality), sharp legal turn ("federal offense"), perfect understatement ("before hatch"), no wasted words
-    - Length: 158 chars (needs trimming)
+2. SCHOOL NURSE (117 chars):
+"Kindergartner glued his eyelids shut with glitter glue; I was peeling them apart with saline when the immunization report locked."
+- 1: YES
+- 2: STRONG - "glitter glue", "peeling them apart with saline", "immunization report locked"
+- 3: STRONG - visceral surprise, dark understatement
+- 4: YES
+- 5: GOOD
 
-12. Stand-up comic: "Missed the showcase — my opener killed so hard the manager made them do twenty more, and I never got on stage."
-    - Wins: Industry voice, ironic turn (killing = punishment), structural absurdity of comedy clubs, lands in one read, tight
-    - Length: 124 chars (already under limit)
+3. DELIVERY RIDER (109 chars):
+"Building bans bikes in elevators; freight key's with the super's cat. I was negotiating with the cat at 11:58."
+- 1: YES
+- 2: STRONG - "super's cat has the key", "negotiating with the cat"
+- 3: STRONG - "negotiating with the cat" is great deadpan
+- 4: YES
+- 5: GOOD
+
+4. STAGE MANAGER (112 chars):
+"Lead's quick-change zipper jammed at the neck; I cut him out with trauma shears in the wings when the rehearsal report was due."
+- 1: YES
+- 2: STRONG - "quick-change zipper", "at the neck", "trauma shears", "in the wings"
+- 3: GOOD - "trauma shears" specific and surprising
+- 4: YES
+- 5: GOOD
+
+5. NIGHT BAKER (95 chars):
+"Brioche collapsed into soup at 3 AM; I was kneading it back to life when the investor deck was due."
+- 1: YES
+- 2: STRONG - "collapsed into soup", "kneading it back to life", "3 AM", "investor deck"
+- 3: GOOD - personification is funny but gentler
+- 4: YES
+- 5: EXCELLENT - tightest
 
 ---
 
-FINAL PICK: The comic line is strongest — it's the only one already under 140 chars, the voice is unmistakable, the turn is structural not situational, and it lands without a single filler word. The teacher and messenger lines need cutting that would lose their best details.
+RANKING AGAINST CURRENT (first 3 criteria decide):
+
+Current:  1=Y, 2=Strong, 3=Strong
+Court:    1=Y, 2=STRONGER, 3=STRONGER  ← BEATS on 2 & 3, ties 1
+Nurse:    1=Y, 2=Strong, 3=Strong      ← TIES on all three
+Rider:    1=Y, 2=Strong, 3=Strong      ← TIES on all three
+Stage:    1=Y, 2=Strong, 3=Good        ← LOSES on 3
+Baker:    1=Y, 2=Strong, 3=Good        ← LOSES on 3
+
+VERDICT: Court clerk line CLEARLY BEATS current on criteria 2 & 3 (heaviest weighted).
+The "1972 stapler that only jams on Tuesdays" is a more specific, proving detail than "rehearsing unprecedented headwinds in three octaves," and the understated absurdity of a day-specific stapler flaw lands a harder laugh on the final word.
